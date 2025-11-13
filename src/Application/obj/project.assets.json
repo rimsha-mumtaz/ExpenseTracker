@@ -1,0 +1,95 @@
+{
+  "version": 3,
+  "targets": {
+    "net9.0": {
+      "ExpenseTracker.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "compile": {
+          "bin/placeholder/ExpenseTracker.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/ExpenseTracker.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ExpenseTracker.Domain/1.0.0": {
+      "type": "project",
+      "path": "../Domain/ExpenseTracker.Domain.csproj",
+      "msbuildProject": "../Domain/ExpenseTracker.Domain.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net9.0": [
+      "ExpenseTracker.Domain >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\rimsh\\.nuget\\packages\\": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "\\\\wsl.localhost\\Ubuntu-20.04\\home\\dev\\git\\ExpenseTracker\\src\\Application\\ExpenseTracker.Application.csproj",
+      "projectName": "ExpenseTracker.Application",
+      "projectPath": "\\\\wsl.localhost\\Ubuntu-20.04\\home\\dev\\git\\ExpenseTracker\\src\\Application\\ExpenseTracker.Application.csproj",
+      "packagesPath": "C:\\Users\\rimsh\\.nuget\\packages\\",
+      "outputPath": "\\\\wsl.localhost\\Ubuntu-20.04\\home\\dev\\git\\ExpenseTracker\\src\\Application\\obj\\",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "C:\\Users\\rimsh\\AppData\\Roaming\\NuGet\\NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net9.0"
+      ],
+      "sources": {
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "projectReferences": {
+            "\\\\wsl.localhost\\Ubuntu-20.04\\home\\dev\\git\\ExpenseTracker\\src\\Domain\\ExpenseTracker.Domain.csproj": {
+              "projectPath": "\\\\wsl.localhost\\Ubuntu-20.04\\home\\dev\\git\\ExpenseTracker\\src\\Domain\\ExpenseTracker.Domain.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.300"
+    },
+    "frameworks": {
+      "net9.0": {
+        "targetAlias": "net9.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

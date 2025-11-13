@@ -1,0 +1,30 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run API",
+			"type": "process",
+			"command": "dotnet",
+			"args": [
+				"run",
+				"--project",
+				"${workspaceFolder}/src/Presentation/ExpenseTracker.API/ExpenseTracker.API.csproj"
+			],
+			"isBackground": true,
+			"problemMatcher": {
+				"owner": "csharp",
+				"pattern": {
+					"regexp": ".",
+					"file": 1,
+					"location": 2,
+					"message": 3
+				},
+				"background": {
+					"activeOnStart": true,
+					"beginsPattern": "Building...",
+					"endsPattern": "Now listening on"
+				}
+			}
+		}
+	]
+}

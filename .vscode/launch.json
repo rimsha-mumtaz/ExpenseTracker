@@ -1,0 +1,22 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Launch and Debug API",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "Run API",
+            "program": "${workspaceFolder}/src/Presentation/bin/Debug/net9.0/ExpenseTracker.API.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/src/Presentation",
+            "stopAtEntry": false,
+            "console": "integratedTerminal",
+            "requireExactSource": true,
+            "env": {
+                "DOTNET_USE_POLLING_FILE_WATCHER": "1",
+                "ASPNETCORE_ENVIRONMENT": "Development",
+                "ASPNETCORE_URLS": "http://localhost:5000;https://localhost:5001"
+            }
+        }
+    ]
+}
